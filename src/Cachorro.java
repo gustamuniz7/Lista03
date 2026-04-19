@@ -1,25 +1,23 @@
-public class Cachorro extends AnimalAB{
+public class Cachorro extends AnimalTerrestreAB{
 
-    public Cachorro(String nome) {
-        super(nome);
+    public Cachorro() {
+        nome = "Cachorro";
+        tipoAnimal = "Mamífero";
+        habitat = "Terra";
+        quantidadePatas = 4;
     }
 
-    @Override
-    public void comer(double quantidadeComida) {
-        this.totalComidaIngerida += quantidadeComida;
-        System.out.println(nome + " comeu ração.");
+    public void comer() {
+        comidaIngerida += 2;
     }
 
-    @Override
-    public void moverse(double distancia) {
-        this.totalCaminhoPercorrido += distancia;
-        System.out.println(nome + " correu atrás de uma bola.");
+    public void moverse() {
+        caminhoPercorrido += 10;
     }
 
-    @Override
-    public void dormir(double horasDormidas) {
-        this.totalHorasDormidas += horasDormidas;
-        System.out.println(nome + " dormiu na casinha.");
+    public void dormir() {
+        horasDormidas += 8;
     }
+
 }
 
